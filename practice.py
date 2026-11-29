@@ -19,6 +19,7 @@ class student:
 
     def get_grade(self):
         return grade.get_marks(self.__marks)
+    
     def display(self):
         print("roll no:",self.roll_no)
         print("name:",self.name)
