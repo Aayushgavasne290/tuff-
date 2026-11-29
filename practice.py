@@ -62,5 +62,5 @@ s3.set_marks(96)
 c1 = classroom("mca div a")
 c1.add_students(s1)
 c1.add_students(s2)
-c1.add_students(s3)   # <-- added s3 here
+c1.add_students(s3)  
 c1.show_all()                
