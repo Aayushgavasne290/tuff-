@@ -27,6 +27,7 @@ class student:
         print("grade:",self.get_grade())
         print("date of admission :",self.admission_date)
         
+        
 class classroom:
     def __init__(self,class_name):
         self.class_name=class_name
@@ -37,17 +38,27 @@ class classroom:
     def show_all(self):
         for s in self.students:
             s.display()     
-                
-        
-s1=student(101,"sachin","B.Tech")
-s2=student(102,"san","B.Tech")
+
+class ScholarStudent(student):
+    def __init__(self, roll_no, name, course, scholarship):
+        super().__init__(roll_no, name, course)
+        self.scholarship = scholarship
+
+    def display(self):
+        super().display()
+        print("scholarship:", self.scholarship)
+
+
+s1 = student(101, "sachin", "B.Tech")
+s2 = student(102, "san", "B.Tech")
+s3 = ScholarStudent(103, "aarav", "mca", 25000)
+
 s1.set_marks(90)
-print("value fetched through get and set method:",s1.get_marks())
 s2.set_marks(160)
-print("value fetched through get and set method:",s2.get_marks())
-# s1.display()          
-# s2.display()     
-c1=classroom("mca div a")
+s3.set_marks(96)
+
+c1 = classroom("mca div a")
 c1.add_students(s1)
 c1.add_students(s2)
-c1.show_all()
+c1.add_students(s3)   # <-- added s3 here
+c1.show_all()                
