@@ -1,10 +1,12 @@
 import grade
+import datetime
 class student:
     def __init__(self,roll_no,name,course):
         self.roll_no=roll_no
         self.name=name
         self.course=course
         self.__marks=0    
+        self.admission_date=datetime.date.today()
         
     def set_marks(self,marks):
         if 0<=marks<=100:
@@ -23,6 +25,8 @@ class student:
         print("course:",self.course)
         print("marks:",self.__marks)
         print("grade:",self.get_grade())
+        print("date of admission :",self.admission_date)
+        
 class classroom:
     def __init__(self,class_name):
         self.class_name=class_name
