@@ -63,4 +63,6 @@ c1 = classroom("mca div a")
 c1.add_students(s1)
 c1.add_students(s2)
 c1.add_students(s3)  
-c1.show_all()                
+c1.show_all()       
+
+        #  remaing two question and and scenearios will do tommrow 
