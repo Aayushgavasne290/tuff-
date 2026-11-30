@@ -41,6 +41,7 @@ class classroom:
         for s in self.students:
             s.display()     
 
+#  inheritance 
 class ScholarStudent(student):
     def __init__(self, roll_no, name, course, scholarship):
         super().__init__(roll_no, name, course)
