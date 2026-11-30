@@ -25,7 +25,15 @@ class student:
     
     def get_grade(self):
         return grade.get_marks(self.__marks)
+    def __gt__(self,other):# itha bagh there are diff tyep of operratos we habe use greater than op,other is always taken as argument 
+        return self.__marks>other.__marks
+    
+    def display(self):
+        print("name:",self.name)
+        print("roll_no:",self.roll_no)
+        print("course:",self.course)
+        print("admission date:",self.admission_date)# we have use and created it above 
+        print("grade:",self.get_grade())# here we have creaded grade name python file and stored it in a get grade function
                     
         
         
-    def display()    
