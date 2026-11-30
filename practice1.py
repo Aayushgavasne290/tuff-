@@ -34,6 +34,20 @@ class student:
         print("course:",self.course)
         print("admission date:",self.admission_date)# we have use and created it above 
         print("grade:",self.get_grade())# here we have creaded grade name python file and stored it in a get grade function
-                    
+        
+    def scolarshipstudent(student): 
+        def __init__(self,name,roll_no,course,scolarship):
+            super().__init__(name,roll_no,course)
+            self.scolarship=scolarship
+        def display(self):
+            super().display()
+            print("scolarship:",self.scolarship)       
+    
+class Classroom:
+    def __init__(self,class_name):
+        self.classname=class_name
+        self.students=[]
+    def add_students(self,student__obj):
+        self.students.append(student__obj)    
         
         
