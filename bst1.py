@@ -7,7 +7,7 @@ class node:
         self.price = price
         self.next = None
         
-# linked list class implementation
+# linked list class implementation just used another name for it to avoid confusion with the node class
 class productlist:
     def __init__(self):
         self.head=None
@@ -37,6 +37,7 @@ class productlist:
         temp=self.head
         while temp is not None:
             if temp.pid==pid:
+                temp.quantity=quantity
                 print("quantity updated")
                 return
             temp=temp.next     
