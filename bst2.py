@@ -97,7 +97,7 @@ class bst:
             return 0
         return self.total(root) / self.count(root)
 
-    # 4. Count Scores Above 50
+    
     def count_above_50(self, root):
         if root is None:
             return 0
@@ -128,8 +128,7 @@ print("\nStudents Above 50:")
 print(b.count_above_50(b.root))
 
 print("\nSearch Score 67:")
-print(b.search(b.root, 67))    # NOW WORKS -> True
-
+print(b.search(b.root, 67))    #
 print("\nDelete Score 67:")
 b.root = b.delete(b.root, 67)
 
