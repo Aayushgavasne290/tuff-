@@ -136,4 +136,5 @@ print("After Deletion:")
 b.inorder(b.root)
 
 print("\n\nAverage Score:")
+
 print(round(b.average(b.root), 2))
