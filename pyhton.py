@@ -8,3 +8,8 @@ class node:
 class linkelist:
     def __init__(self):
         self.head = None
+        
+    def  insert(self, name, price):
+        newnode=node(name, price)
+        if self.head is None:
+            self.head=newnode   
