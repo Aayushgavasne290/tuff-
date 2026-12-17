@@ -15,8 +15,6 @@ print(square(4))
 
 
 
-
-
 ### merge sort algorithm implementation in Python
 def merge_sort(arr):
     if len(arr)>1:
