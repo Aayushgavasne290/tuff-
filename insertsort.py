@@ -1,4 +1,5 @@
 ## insertion sort algorithm
 
 def insertion_sort(arr):
-    for 
+    for i in range(1, len(arr)):
+        key = arr[i]
