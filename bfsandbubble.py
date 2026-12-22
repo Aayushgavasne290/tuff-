@@ -3,7 +3,22 @@
 #           b. Create Binary_Search  Function to search any elements in the data set
 def bubble_sort(arr):
     n=len(arr)
-    for i in range(n-1):
-        swapped=False
-        for j in range(n-i-1):
-            if arr[j]
+    
+    for i in range(n):
+        for j in range(0,n-i-1):
+            if arr[j]>arr[j+1]:
+                temp=arr[j]
+                arr[j]=arr[j+1]
+                arr[j+1]=temp
+    return arr
+
+n=int(input("enter number ofelements"))
+data=[]
+for i in range(n):
+    num=int(input("enter the element::"))
+    data.append(num)
+    
+print("original:",data)
+sorted_data=bubble_sort(data)
+print("sorted",sorted_data)    
+                
