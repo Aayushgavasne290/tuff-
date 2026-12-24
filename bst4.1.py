@@ -24,7 +24,7 @@ def binry_search(arr,key):
     while low<=high:
         mid=(low+high)//2
         
-        if[arr]==key:
+        if arr[mid]==key:
             return mid
         
         elif arr[mid]<key:
@@ -35,6 +35,7 @@ def binry_search(arr,key):
     return -1
 
 arr=[45,17,38,72,55]
+arr.sort()
 key=55
 
 result=binry_search(arr,key)
