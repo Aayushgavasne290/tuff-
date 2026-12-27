@@ -14,7 +14,7 @@ class stack:
         self.history.append(url)
         print("website added",url)
     def pop(self):
-        if len(self.history==0):
+        if len(self.history)==0:
             print("history is none")
         else:
             removed=self.history.pop()
