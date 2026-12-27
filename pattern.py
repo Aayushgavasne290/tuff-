@@ -51,7 +51,7 @@ li=linkedlist()
 li.insert(10)
 li.insert(20)       
 
-li.display()
+li.display ()
 
 li.search(20)
 
