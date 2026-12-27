@@ -11,4 +11,4 @@ def insert(self, data):
     new_node = node(data)
     if self.head is None:
         
-                
+            

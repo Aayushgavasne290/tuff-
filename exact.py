@@ -14,9 +14,11 @@ class book:
         self.book_id=random.randint(100,999)
         self.name=name
         self.price=price
+        
     def validate_price(self):
         if self.price<=0:
             raise invalidpriceerror("ivalid book price")
+        
     def display(self):
         try:
             self.check_price()
