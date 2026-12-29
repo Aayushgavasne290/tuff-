@@ -64,7 +64,7 @@ arr=[1,2,33,44,55]
 key=55
 result=linear_search(arr,key)
 if result!=-1:
-    print("result found in arr")
+    print("result found in index:",result)
 else:
     print("not found")    
     
